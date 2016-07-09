@@ -1,0 +1,23 @@
+**** First version
+First version of *anubad* was build on tkinter.
+
+[[https://raw.githubusercontent.com/foss-np/anubad/dump/screenshots/01.png]]
+
+**** Demo version
+Current version of *anubad* demo base on first tkinter build.
+
+[[https://raw.githubusercontent.com/foss-np/anubad/dump/screenshots/02.png]]
+
+**** First Gtk3 version
+[[https://raw.githubusercontent.com/foss-np/anubad/dump/screenshots/04.png]]
+
+**** UI change
+[[https://raw.githubusercontent.com/foss-np/anubad/dump/screenshots/06.png]]
+
+**** Alternative UI
+[[https://raw.githubusercontent.com/foss-np/anubad/dump/screenshots/07.png]]
+
+**** Current Version
+[[https://raw.githubusercontent.com/foss-np/anubad/dump/screenshots/08.png]]
+
+
