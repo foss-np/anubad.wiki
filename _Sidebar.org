@@ -1,3 +1,8 @@
+#+STARTUP: showall
+#+DATE: Saturday, Oct 22 2016
+
 * plugins
-- [[https://github.com/foss-np/anubad/wiki/espeak][espeak]]
-- [[https://github.com/foss-np/anubad/wiki/linux][linux]] 
+  - [[https://github.com/foss-np/anubad/wiki/espeak][espeak]]
+  - [[https://github.com/foss-np/anubad/wiki/linux][linux]]
+  - [[https://github.com/foss-np/anubad/wiki/n2w][n2w]]
+  - [[https://github.com/foss-np/anubad/wiki/tricks][tricks]]
