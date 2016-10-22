@@ -1,0 +1,6 @@
+Text to Speech interface
+
+Pronounce the selected word using espeak text to speech engine.
+
+| platform | posix  |
+| depends  | espeak |
