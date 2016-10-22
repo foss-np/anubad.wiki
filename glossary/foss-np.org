@@ -1,0 +1,3 @@
+glossary maintain by foss-np community
+
+language pairs en2ne ne2en

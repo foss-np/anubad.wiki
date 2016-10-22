@@ -1,6 +1,9 @@
 #+STARTUP: showall
 #+DATE: Saturday, Oct 22 2016
 
+* glossaries
+  - [[https://github.com/foss-np/np-l10n-glossary/][foss-np]]
+
 * plugins
   - [[https://github.com/foss-np/anubad/wiki/espeak][espeak]]
   - [[https://github.com/foss-np/anubad/wiki/linux][linux]]
