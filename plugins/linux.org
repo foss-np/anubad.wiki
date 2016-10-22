@@ -1,0 +1,7 @@
+plugins specific to linux platform integration
+
+Display search results in notification and Global keybind to grab
+clipboard to anubad.
+
+| platform | posix               |
+| depends  | xclip, libkeybinder |
