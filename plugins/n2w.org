@@ -1,0 +1,5 @@
+digits into words
+
+Convert the numbers into words.
+
+| depends  | xclip, libkeybinder |

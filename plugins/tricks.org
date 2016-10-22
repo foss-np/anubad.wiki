@@ -1,0 +1,6 @@
+tricks for power users
+
+Collection of extra functionality and fancy tricks, for developers,
+and power users, not really required plugins.
+
+| platform | posix |
